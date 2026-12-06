@@ -1,0 +1,59 @@
+# Credentials and sensitive information
+.env
+.env.*
+!.env.example
+schwab_token.json
+*token*.json
+Black_Scholes_Trading_Algorithm_Chat.md
+
+# Keys, certificates, and credentials
+*.key
+*.pem
+*.ppk
+*.pub
+id_rsa*
+id_ed25519*
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local databases, logs, and archives
+*.db
+*.sqlite
+*.log
+*.log.*
+*.zip
+*.tar.gz
+*.csv
+
+# Editor/IDE configs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Options backtester data cache and run outputs
+backtest_cache/
+backtest_results/
+
+# Local non-repo documents, audits, and raw data
+*.pdf
+backtest_data/
+audit_*/
+
+# VM operational / runtime lock artifacts
+ai-investment-bot.service
+start_bot.sh
+backups/
+bot.pid
+*.lock

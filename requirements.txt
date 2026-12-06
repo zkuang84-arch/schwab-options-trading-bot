@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+alpaca-py
+quiverquant
+pandas-ta-classic
+yfinance
+numba
+robin-stocks
+python-dotenv
+schwab-py
+
